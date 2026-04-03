@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">GestEventosPersonales</string>
+    <string name="nombre_evento">Nombre del evento</string>
+    <string name="lugar">Lugar</string>
+    <string name="fecha">Fecha</string>
+    <string name="hora">Hora</string>
+    <string name="tipo_de_evento">Tipo de Evento</string>
+    <string name="guardar_evento">Guardar Evento</string>
+    <string name="compartir_evento">Compartir Evento</string>
+    <string name="abrir_ubicacion">Abrir Ubicación</string>
+    <string name="mi_cumpleanos">Mi Cumpleaños</string>
+    <string name="casa_de_campo">Casa de campo</string>
+    <string name="agregar_evento">Agregar evento</string>
+
+    <string name="detalle_lugar">Lugar: %1$s</string>
+    <string name="detalle_fecha_hora">Fecha: %1$s - Hora: %2$s</string>
+    <string name="formato_item_fecha">%1$s - %2$s</string>
+
+    <string-array name="tipos_evento">
+        <item>Seleccione un tipo…</item>
+        <item>Cumpleaños</item>
+        <item>Reunión</item>
+        <item>Salida</item>
+        <item>Otro</item>
+    </string-array>
+</resources>
